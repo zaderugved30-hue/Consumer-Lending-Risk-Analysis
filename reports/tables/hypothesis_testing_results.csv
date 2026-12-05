@@ -1,0 +1,8 @@
+Business_Question,Test,Statistic,P_Value,Decision
+Lower mean income among payment-difficulty cases,Welch t-test (left-tailed),-0.7306653940270104,0.23249521372012635,Fail to reject H0
+CODE_GENDER associated with TARGET,Pearson chi-square,920.429134976968,3.5548981852974554e-202,Reject H0
+NAME_EDUCATION_TYPE associated with TARGET,Pearson chi-square,1019.2131873088356,2.4476812052198174e-219,Reject H0
+Higher risk among previously refused applicants,Two-proportion z-test (right-tailed),30.368762600384322,7.102653907411112e-203,Reject H0
+Rate exceeds hypothetical 8% benchmark,One-proportion z-test (right-tailed),1.489743087132797,0.06814590036316004,Fail to reject H0
+Mean income differs across education groups,Welch ANOVA,1649.0479779339728,0.0,Reject H0
+Income variance differs by TARGET,Median-centered Levene,2.433741501201647,0.1187501932348201,Fail to reject H0
